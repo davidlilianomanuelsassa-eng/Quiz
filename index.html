@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b2e">
+  <title>SASSA QUIZ — Futebol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SASSA QUIZ início"><span class="brand-mark">SQ</span><span>SASSA <b>QUIZ</b><small>FUTEBOL É CONHECIMENTO</small></span></a>
+    <div class="top-right"><span class="live-dot"></span> DESAFIO DE FUTEBOL <span class="top-divider"></span><span id="headerMode">MODO INDIVIDUAL</span></div>
+  </header>
+  <main>
+    <section id="home" class="screen active">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> O TEU CONHECIMENTO ENTRA EM CAMPO</div>
+          <h1>DOMINA O<br><em>JOGO.</em></h1>
+          <p>Do Girabola à Liga dos Campeões. Testa o que sabes sobre o futebol mundial, africano e angolano.</p>
+          <div class="hero-actions"><button class="btn btn-primary" id="startBtn">JOGAR AGORA <span>↗</span></button><button class="btn btn-ghost" id="multiplayerBtn">JOGAR COM AMIGOS <span>＋</span></button></div>
+          <div class="hero-stats"><div><b>04</b><span>CATEGORIAS</span></div><i></i><div><b>04</b><span>ALTERNATIVAS</span></div><i></i><div><b>01</b><span>CAMPEÃO</span></div></div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="ball">⚽</div>
+          <div class="floating-card card-top"><span>WORLD FOOTBALL</span><b>O MUNDO JOGA AQUI</b></div>
+          <div class="floating-card card-bottom"><span>ANGOLA 🇦🇴</span><b>O NOSSO FUTEBOL TAMBÉM CONTA</b></div>
+          <div class="hero-number">01<span>/04</span></div>
+        </div>
+      </div>
+      <div class="section-head"><div><span class="eyebrow">ESCOLHE O TEU CAMPO</span><h2>QUATRO MUNDOS. UM DESAFIO.</h2></div><span class="muted">01 — 04</span></div>
+      <div class="category-grid">
+        <button class="category-card selected" data-category="world"><span class="cat-index">01</span><span class="cat-icon">🌍</span><b>FUTEBOL MUNDIAL</b><small>Clubes, selecções, craques e história.</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card" data-category="africa"><span class="cat-index">02</span><span class="cat-icon">🌍</span><b>FUTEBOL AFRICANO</b><small>CAN, países, clubes e estrelas africanas.</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card" data-category="angola"><span class="cat-index">03</span><span class="cat-icon">🇦🇴</span><b>FUTEBOL ANGOLANO</b><small>Girabola, Palancas Negras e clubes.</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card" data-category="news"><span class="cat-index">04</span><span class="cat-icon">⚡</span><b>ACTUALIDADE</b><small>Transferências, resultados e novidades.</small><span class="cat-arrow">↗</span></button>
+      </div>
+      <footer>© 2026 SASSA QUIZ <span>APRENDE. RESPONDE. VENCE.</span></footer>
+    </section>
+
+    <section id="game" class="screen">
+      <div class="game-top"><button class="back-btn" id="exitGame">← SAIR</button><span id="gameCategory">FUTEBOL MUNDIAL</span><span class="round-label" id="roundLabel">PERGUNTA 01 / 05</span></div>
+      <div class="game-layout">
+        <div class="question-panel">
+          <div class="question-meta"><span class="eyebrow">DESAFIO SASSA</span><span id="difficulty">NÍVEL MÉDIO</span></div>
+          <div class="progress-track"><div id="progressBar"></div></div>
+          <h2 id="questionText">A carregar pergunta...</h2>
+          <div class="answers" id="answers"></div>
+          <div class="question-bottom"><span>ESCOLHE UMA RESPOSTA</span><span id="questionPoints">+100 PONTOS</span></div>
+        </div>
+        <aside class="score-panel"><div class="timer-wrap"><div class="timer" id="timer">20</div><span>SEGUNDOS</span></div><div class="score-divider"></div><small>PONTUAÇÃO</small><strong id="score">0000</strong><div class="score-divider"></div><small>ACERTOS</small><strong id="hits">0 <i>/ 5</i></strong><div class="score-note">Cada resposta certa vale 100 pontos. Responde antes que o tempo termine.</div></aside>
+      </div>
+    </section>
+
+    <section id="result" class="screen">
+      <div class="result-card"><span class="eyebrow">FIM DO DESAFIO</span><div class="result-medal">🏆</div><h1 id="resultTitle">BOM JOGO!</h1><p id="resultMessage">O teu resultado está pronto.</p><div class="result-score"><strong id="finalScore">0000</strong><span>PONTOS</span></div><div class="result-stats"><div><b id="finalHits">0/5</b><small>RESPOSTAS CERTAS</small></div><div><b id="finalRate">0%</b><small>APROVEITAMENTO</small></div></div><button class="btn btn-primary" id="playAgain">JOGAR NOVAMENTE ↗</button><button class="btn btn-ghost" id="homeBtn">VOLTAR AO INÍCIO</button></div>
+    </section>
+
+    <section id="rooms" class="screen">
+      <div class="room-wrap"><button class="back-btn" id="backHome">← INÍCIO</button><span class="eyebrow">DESAFIA A TUA EQUIPA</span><h1>O FUTEBOL É<br><em>MELHOR JUNTOS.</em></h1><p>Cria uma sala privada ou entra numa partida através de um código.</p><div class="room-actions"><div class="room-box"><span>01 / ANFITRIÃO</span><h3>CRIAR SALA</h3><p>Prepara uma partida e partilha o código com os teus amigos.</p><button class="btn btn-primary" id="createRoom">CRIAR SALA ↗</button><div id="createdRoom" class="room-code hidden"></div></div><div class="room-box"><span>02 / CONVIDADO</span><h3>ENTRAR NA SALA</h3><p>Já tens um código? Introduz aqui para entrar.</p><input id="roomInput" maxlength="6" placeholder="CÓDIGO DA SALA" aria-label="Código da sala"><button class="btn btn-ghost" id="joinRoom">ENTRAR NA SALA →</button><div id="roomNotice" class="notice"></div></div></div><div class="room-footnote">As salas online sincronizadas e os convites entre dispositivos serão activados na integração do servidor. Esta versão prepara a interface das salas.</div></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body></html>
